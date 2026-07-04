@@ -31,7 +31,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,express,mongodb,html,css,tailwind,git,github,docker,postman,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=js,react,redux,nodejs,express,mongodb,html,css,tailwind,git,github,postman,vscode" />
 </p>
 
 ---
